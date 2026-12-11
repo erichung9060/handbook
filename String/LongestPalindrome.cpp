@@ -11,7 +11,7 @@ string LongestPalindrome(string s) {
             int mirror = C - (i - C);
             p[i] = min(R - i, p[mirror]);
         } else {
-            p[0] = 0;
+            p[i] = 0;
         }
 
         while (i - 1 - p[i] >= 0 && i + 1 + p[i] < n && str[i - 1 - p[i]] == str[i + 1 + p[i]]) {
