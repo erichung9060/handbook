@@ -11,6 +11,7 @@ using namespace std;
 const int mod = 998244353;
 const int inf = 1e18;
 const int MAXN = 2e5 + 5;
+const int LOG = 20;
 
 void solve(int TC, int tc){
     
